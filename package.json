@@ -1,0 +1,31 @@
+{
+  "name": "zerotrace",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Anilove-23/ZeroTrace#readme",
+  "bugs": {
+    "url": "https://github.com/Anilove-23/ZeroTrace/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anilove-23/ZeroTrace.git"
+  },
+  "license": "ISC",
+  "author": "Anilove",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ./backend/src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "keccak256": "^1.0.6",
+    "merkletreejs": "^0.6.0",
+    "nodemon": "^3.1.14",
+    "starknet": "^9.4.2"
+  }
+}
